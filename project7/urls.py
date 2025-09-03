@@ -24,4 +24,9 @@ urlpatterns = [
     path('test2/',test2,name='test2'),
     path('test3/',test3,name='test3'),
     path('test4/',test4,name='test4'),
+    path('new/',new,name='new'),
 ]
+
+
+
+

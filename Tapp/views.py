@@ -9,3 +9,6 @@ def test3(request):
     return render(request,'test3.html')
 def test4(request):
     return render(request,'test4.html')
+
+def new(request):
+    return render(request,'new.html')
